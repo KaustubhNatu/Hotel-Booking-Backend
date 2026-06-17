@@ -54,7 +54,7 @@ CREATE DATABASE hotel_db;
 Add your DB credentials:
 spring.datasource.url=jdbc:postgresql://localhost:5432/hotel_db
 spring.datasource.username=postgres
-spring.datasource.password=postgres
+spring.datasource.password="your_password"
 4. Run the application
 ./mvnw spring-boot:run
 Flyway migrations will auto-create tables and seed initial data.
